@@ -1,27 +1,28 @@
 # =========================
-# UI TESTING (Selenium)
+# UI TESTING
 # =========================
 selenium==4.18.0
 webdriver-manager==4.0.1
+axe-selenium-python==2.1.6
 
 # =========================
 # API TESTING
 # =========================
 requests==2.31.0
 jsonschema==4.21.0
+responses==0.25.0
 
 # =========================
-# TEST FRAMEWORK (Pytest)
+# TEST FRAMEWORK
 # =========================
 pytest==8.0.0
 pytest-xdist==3.5.0
 pytest-rerunfailures==13.0
 pytest-ordering==0.6
-pytest-html==4.1.1
 pytest-cov==4.1.0
 
 # =========================
-# BDD (Behave)
+# BDD
 # =========================
 behave==1.2.6
 allure-behave==2.13.2
@@ -30,6 +31,7 @@ allure-behave==2.13.2
 # REPORTING
 # =========================
 allure-pytest==2.13.2
+pytest-html==4.1.1
 
 # =========================
 # DATABASE
@@ -39,30 +41,12 @@ psycopg2-binary==2.9.9
 pymysql==1.1.0
 
 # =========================
-# CONTRACT TESTING
-# =========================
-pact-python==1.5.2
-
-# =========================
-# ACCESSIBILITY TESTING
-# =========================
-axe-selenium-python==2.1.6
-
-# =========================
-# MOCKING
-# =========================
-responses==0.25.0
-
-# NOTE: wiremock is optional (Java dependency required)
-# wiremock==2.6.0
-
-# =========================
 # VISUAL TESTING
 # =========================
 pillow==10.2.0
 
 # =========================
-# TEST DATA GENERATION
+# TEST DATA
 # =========================
 faker==22.0.0
 openpyxl==3.1.2
@@ -80,11 +64,11 @@ black==24.1.1
 pylint==3.0.3
 
 # =========================
-# NOTIFICATIONS
+# NOTIFICATION
 # =========================
 slack-sdk==3.26.1
 
 # =========================
-# CONFIG MANAGEMENT
+# CONFIG
 # =========================
 python-dotenv==1.0.1

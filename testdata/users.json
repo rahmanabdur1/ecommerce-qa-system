@@ -1,0 +1,23 @@
+
+{
+  "users": [
+    {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "role": "standard",
+      "name": "Standard User"
+    },
+    {
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "role": "locked",
+      "name": "Locked User"
+    },
+    {
+      "username": "problem_user",
+      "password": "secret_sauce",
+      "role": "problem",
+      "name": "Problem User"
+    }
+  ]
+}
